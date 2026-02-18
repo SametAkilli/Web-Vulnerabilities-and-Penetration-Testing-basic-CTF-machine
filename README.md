@@ -1,2 +1,2 @@
 # Web-Vulnerabilities-and-Penetration-Testing-basic-CTF-machine
-You can learn about the main web vulnerabilities and their basic logic through documentation and applications.
+You can learn about the main web vulnerabilities and their basic logic through documentation and applications. Whether you hack a vulnerable web machine running on your own web server or access the vulnerable web application from the "host.docker.internal" domain by running a virtual machine provided by the system (you can access the system by adding the port of the vulnerable web application running on your main machine to the end of the host.docker.internal domain).
